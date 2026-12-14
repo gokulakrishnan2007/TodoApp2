@@ -1,0 +1,149 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f9;
+}
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 30px auto;
+}
+.container h1 {
+  text-align: center;
+  color: #222;
+  margin-bottom: 25px;
+}
+.header {
+  display: flex;
+  gap: 15px;
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  margin-bottom: 25px;
+}
+.header input {
+  flex: 1;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  font-size: 15px;
+}
+.header input:focus {
+  border-color: #2563eb;
+}
+.header button {
+  padding: 12px 20px;
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.main {
+  margin-top: 20px;
+}
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+.top-bar h2 {
+  color: #222;
+}
+.top-bar label {
+  margin-right: 10px;
+}
+.top-bar select {
+  padding: 9px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+.empty-message {
+  text-align: center;
+  margin-top: 70px;
+  color: #777;
+}
+.todo-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.todo-card {
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+.todo-card h3 {
+  margin-bottom: 12px;
+  color: #222;
+}
+.todo-card p {
+  color: #666;
+  margin-bottom: 18px;
+}
+.todo-card input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+.todo-card select {
+  padding: 8px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+.todo-card button {
+  padding: 9px 15px;
+  margin: 8px 5px 0 0;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  cursor: pointer;
+}
+.todo-card button:nth-of-type(1) {
+  background-color: #2563eb;
+}
+.todo-card button:nth-of-type(2) {
+  background-color: #26dc96;
+}
+@media (max-width: 900px) {
+  .todo-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  .container {
+    width: 94%;
+  }
+
+  .header {
+    flex-direction: column;
+  }
+
+  .header input,
+  .header button {
+    width: 100%;
+  }
+
+  .top-bar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .todo-container {
+    grid-template-columns: 1fr;
+  }
+}
