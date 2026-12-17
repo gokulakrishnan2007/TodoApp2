@@ -1,16 +1,65 @@
-# React + Vite
+# User Management CRUD
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This project is a User Management application developed using React and Vite. It allows users to manage user details with CRUD operations.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Add new users
+- View user details
+- Edit user information
+- Delete users
+- Store data using MockAPI
+- Responsive design
 
-## React Compiler
+## Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React JS
+- Vite
+- JavaScript
+- Axios
+- CSS
+- MockAPI
 
-## Expanding the ESLint configuration
+## Installation
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Clone the repository:
+
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+```
+
+Go to the project folder:
+
+```bash
+cd user-management-crud
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Install Axios:
+
+```bash
+npm install axios
+```
+
+Run the project:
+
+```bash
+npm run dev
+```
+
+## API Integration
+
+MockAPI is used to store and manage user information. Axios is used to perform GET, POST, PUT, and DELETE requests.
+
+## Project Description
+
+This project helps users manage personal information such as name, age, email, and mobile number through a simple and user-friendly interface.
+
+## Author
+
+Gokula Krishnan K
